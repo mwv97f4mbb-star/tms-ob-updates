@@ -1,11 +1,11 @@
 {
- "version": "1.0.7",
- "file": "OB_Setup_1_0_7.exe",
- "sha256": "bdcc9d9fb9dd9e4bcbf3828e61d7d9121b908c4da24afec6d9b435224c9eae23",
+ "version": "1.1.0",
+ "file": "OB_Setup_1_1_0.exe",
+ "sha256": "4af4c8cc925d779be5157e42f60d2525c2d8650adc24ae3337cc8ab0557cf506",
  "changelog": {
-  "ru": "— Первый запуск Chrome теперь ВИДИМЫЙ при новом профиле (первичная настройка: поисковик и т.п.), дальше — скрытый\n— Общие улучшения стабильности",
-  "en": "— First Chrome launch is now VISIBLE for a fresh profile (first-run setup: search engine etc.), hidden afterwards\n— General stability improvements",
-  "pl": "— Pierwszy start Chrome jest teraz WIDOCZNY dla nowego profilu (konfiguracja: wyszukiwarka itp.), później ukryty\n— Ogólne ulepszenia stabilności"
+  "ru": "Версия 1.1.0\n— Улучшения отчёта аудита и Excel\n— Вкладка «Загрузки»: исправлено обновление таблицы и перевод\n— Общие исправления стабильности",
+  "en": "Version 1.1.0\n— Audit report and Excel improvements\n— Loads tab: table refresh and translation fixes\n— General stability fixes",
+  "pl": "Wersja 1.1.0\n— Ulepszenia raportu audytu i Excela\n— Zakładka Załadunki: poprawki odświeżania tabeli i tłumaczenia\n— Ogólne poprawki stabilności"
  },
- "url": "https://github.com/mwv97f4mbb-star/tms-ob-updates/releases/download/v1.0.7/OB_Setup_1_0_7.exe"
+ "url": "https://github.com/mwv97f4mbb-star/tms-ob-updates/releases/download/v1.1.0/OB_Setup_1_1_0.exe"
 }
